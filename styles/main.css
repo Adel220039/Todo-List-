@@ -1,0 +1,195 @@
+main{
+  margin: 20px;
+  border: 1px solid gray;
+  width: 1200px;
+  display: block;
+  justify-content: center;
+  border-radius: 10px;
+  box-shadow: inset 1px 1px 4px rgba(0, 0, 0, 0.5);
+  
+}
+
+
+
+.sort-by{
+  margin-top: 25px;
+  display: flex;
+  justify-content: end;
+  font-size: 18px;
+  margin-right: 10px;
+}
+.sort-by select{
+  border: none;
+
+  outline: none;
+  width: 20px;
+}
+.task{
+  display: flex;
+  height: 65px;
+  align-items: center;
+  font-size: 20px;
+  margin: 10px;
+  border-radius: 7px;
+  border:1px solid gray;
+  justify-content: space-between;
+  gap: 30px;
+  box-shadow: 1px 1px 4px rgba(0, 0, 0, 0.5);
+}
+.task > div:not(.btn-more-container) {
+  display: flex;
+  width: 300px;
+  gap: 120px;
+}
+.text{
+  flex: 1;
+  width: auto;
+  margin-left: 10px;
+}
+
+.task img{
+  width: 20px;
+  height: 20px;
+  border-radius: 10px;
+}
+
+.btn-more{
+  background-color: white;
+  width: 30px;
+  height: 30px;
+  border-radius: 15px;
+  border: none;
+  box-shadow: 0.1px 0.1px 1px rgba(0, 0, 0, 0.5);
+  cursor: pointer;
+  transition: opacity 4ms;
+}
+.btn-more:hover{
+  opacity: 0.8;
+}
+.btn-more img{
+  margin-top: 2px;
+}
+
+.btn-more-container {
+  position: relative;
+  display: flex;
+  align-items: center;
+  margin-right: 10px;
+  margin-left: 40px;
+  
+}
+
+
+
+.remove-edit {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  position: absolute;
+  top: -30px;
+  left: 60px;
+  background-color: white;
+  border-radius: 10px;
+  border: 1px solid gray;
+  padding: 10px;
+  width: auto;
+  z-index: 10;
+}
+
+.remove-edit button {
+  width: 100px;
+  min-width: 60px;
+  max-width: 100%;
+  align-self: flex-start;
+}
+
+.remove, .edit, .save{
+  display: flex;
+  margin-bottom: 5px;
+  justify-content: center;
+  align-items: center;
+  background-color: rgb(36, 31, 31);
+  color: white;
+  border: none;
+  border-radius: 5px;
+  padding: 5px;
+  cursor: pointer;
+}
+
+.empty-section{
+  display: flex;
+  height: 65px;
+  font-size: 18px;
+  margin: 10px;
+  border-radius: 7px;
+  border:1px solid gray;
+  justify-content: center;
+  align-items: center;
+  color: rgb(9, 132, 99);
+  box-shadow:  1px 1px 4px rgba(0, 0, 0, 0.5);
+}
+
+.js-display .remove-edit{
+  display: none;
+}
+.display-dev .remove-edit{
+  display: initial;
+}
+
+.task .text-edit,.task .save, .task .range-edit ,.task .date-edit{
+  display: none;
+}
+
+.task-edit .text, .task-edit .image ,.task-edit .date{
+  display: none;
+}
+
+.task-edit .text-edit,.task-edit .save, .task-edit .range-edit ,.task-edit .date-edit{
+  display: initial;
+}
+
+
+.text-edit, .range-edit, .date-edit{
+  height: 30px;
+}
+
+.text-edit{
+  height: 40px;
+  width: 600px;
+  margin-left: 10px;
+  font-size: 18px;
+  margin-right: 0;
+  outline:rgb(83, 252, 24) ;
+  padding-left:  5px ;
+}
+
+.range-edit{
+  width: 150px;
+  border:none;
+  outline: none;
+  font-size: 18px;
+}
+
+.date-edit{
+  width: 140px;
+  font-size: 18px;
+  outline: none;
+}
+
+@media (max-width : 1222px) {
+  main{
+    width: auto;
+  }
+}
+
+@media (max-width :432px){
+  .btn-more{
+    
+    width: auto;
+    height: 20px;
+  }
+
+  .btn-more-container {
+    margin-left: 20px;
+  }
+}
